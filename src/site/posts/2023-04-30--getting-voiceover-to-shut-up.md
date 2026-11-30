@@ -18,9 +18,9 @@ If you're a designer, developer, or quality assurance tester who uses VoiceOver 
 
 You can also just move to the next bit of content on the page and it'll start talking again from there.
 
-### With Trackpad Commander
+### With trackpad gestures
 
-This works whether using keyboard shortcuts or with [Trackpad Commander](/blog/voiceovers-trackpad-commander-on-mac), but Trackpad Commander also has a gesture to do the same thing: double tap with two fingers.
+This works whether using keyboard shortcuts or [trackpad gestures](/blog/using-voiceover-with-the-trackpad-on-mac), but there’s also a trackpad gesture to do the same thing: double tap with two fingers.
 
 
 ## Muting VoiceOver
@@ -43,9 +43,9 @@ You can also do this from VoiceOver's menus:
 You could, of course, just press the mute volume key on your keyboard but if you want sound other than VoiceOver to play that's not going to cut it. Unfortunately, I couldn't find a shortcut to toggle VoiceOver's mute speech functionality directly.
 
 
-### With Trackpad Commander
+### With trackpad gestures
 
-There is, however, a way of doing it directly with Trackpad Commander: just double tap with three fingers to toggle mute/unmute.
+There is, however, a way of doing it directly with a trackpad gesture: just double tap with three fingers to toggle mute/unmute.
 
 
 ## One more noise-reducing tip
