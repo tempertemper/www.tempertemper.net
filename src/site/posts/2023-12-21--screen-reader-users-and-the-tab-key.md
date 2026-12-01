@@ -8,7 +8,7 @@ related:
     - getting-started-with-voiceover-on-macos
 ---
 
-Screen reader users who use a laptop or desktop computer generally (though [not always](/blog/voiceovers-trackpad-commander-on-mac)) use their keyboard to control their screen reader software. But that doesn't mean they use the keyboard like a keyboard-only user.
+Screen reader users who use a laptop or desktop computer generally (though [not always](/blog/using-voiceover-with-the-trackpad-on-mac)) use their keyboard to control their screen reader software. But that doesn't mean they use the keyboard like a keyboard-only user.
 
 
 ## Keyboard-only users
