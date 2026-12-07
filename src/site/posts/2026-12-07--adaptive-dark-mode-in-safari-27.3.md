@@ -7,7 +7,7 @@ tags:
     - HTML
 ---
 
-Apple is about to release Safari 27.3 (likely at some point this month), and with it comes a feature I've been using a [third-party extension](https://getnoir.app) to get the same effect for years: Adaptive Dark Mode.
+Apple is about to release Safari 27.3 (likely at some point this month), and with it comes a feature I've been using a [third-party extension](https://getnoir.app) for for years: Adaptive Dark Mode.
 
 Their ['Introducing' page](https://webkit.org/blog/18541/introducing-adaptive-dark-mode/) says this:
 
