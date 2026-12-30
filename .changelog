@@ -11,6 +11,9 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
+### Adds
+- Adds an environment variable to block specific newsletter signup email addresses before calling Buttondown
+
 ----------
 
 

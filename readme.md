@@ -15,6 +15,21 @@ Run `npm start` in the project root to spin up the development environment.
 ### Updating dependencies
 Run `npm update` in the project root to update packages.
 
+### Newsletter signup filtering
+
+Set `NEWSLETTER_BLOCKED_EMAILS` in Netlify's environment variables, available to
+Functions in each deploy context that processes newsletter signups. Use exact
+email addresses separated by commas, spaces, or newlines. Matching ignores case
+and surrounding whitespace; it does not block whole domains.
+
+Matching newsletter signups are ignored before calling Buttondown. They still
+appear in Netlify Forms. Unsubscribe requests are still processed for blocked
+addresses. An unset or empty variable disables the filter.
+
+Deploy again after changing the variable. Keep the real addresses out of this
+public repository; for local development, the variable can go in the ignored
+`.env` file.
+
 
 ## Production release
 
