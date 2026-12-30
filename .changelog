@@ -11,13 +11,16 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
+----------
+
+
+## [6.17.8] - 2026-11-30
+
 ### Changes
 - Updates Eleventy to 3.2.0
 - Updates dotenv to 18.0.10
 - Updates markdown-it-anchor to 10.1.1
 - Updates Sass to 2.3.0
-
-----------
 
 
 ## [6.17.7] - 2026-11-13
