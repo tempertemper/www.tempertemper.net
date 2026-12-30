@@ -34,7 +34,7 @@
     "esbuild": "^0.28.1",
     "markdown-it-anchor": "^10.1.1",
     "pagefind": "^1.6.0",
-    "sass": "^1.107.1",
+    "sass": "^1.109.0",
     "uslug": "^1.0.4"
   }
 }
