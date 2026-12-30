@@ -11,6 +11,11 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
+### Changes
+- Updates Eleventy to 3.2.0
+- Updates dotenv to 18.0.10
+- Updates markdown-it-anchor to 10.1.1
+
 ----------
 
 
