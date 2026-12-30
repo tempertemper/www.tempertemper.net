@@ -36,5 +36,8 @@
     "pagefind": "^1.6.0",
     "sass": "^2.3.0",
     "uslug": "^1.0.4"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15"
   }
 }
