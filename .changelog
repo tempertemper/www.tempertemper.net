@@ -11,10 +11,27 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
-### Adds
-- Adds an environment variable to block specific newsletter signup email addresses before calling Buttondown
 
 ----------
+
+
+## [6.18.0] - 2026-11-30
+
+### Adds
+- Saves newsletter signups for recovery
+- Retries signups after temporary failures
+
+### Fixes
+- Prevents duplicate signup requests to Buttondown
+- Pauses signup requests when Buttondown's rate limit is reached
+- Cancels queued signups when someone unsubscribes
+
+
+## [6.17.9] - 2026-11-30
+
+### Adds
+- Blocks newsletter signups from listed email addresses
+- Configures blocked addresses through an environment variable
 
 
 ## [6.17.8] - 2026-11-30
